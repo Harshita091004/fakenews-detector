@@ -1,0 +1,13 @@
+{
+    "model_name": "fake_news_model",
+    "model_version": "v1",
+    "keras_model_file": "fake_news_model.keras",
+    "vectorizer_file": "tfidf_vectorizer.joblib",
+    "label_encoder_file": "label_encoder.joblib",
+    "max_features": 10000,
+    "ngram_range": [
+        1,
+        2
+    ],
+    "spaCy_model": "en_core_web_md"
+}

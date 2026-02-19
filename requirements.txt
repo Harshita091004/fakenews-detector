@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+joblib
+scikit-learn
+tensorflow
+spacy
+kagglehub
+pandas
+numpy
+fastapi
+uvicorn[standard]
+joblib
+scikit-learn
+tensorflow
+matplotlib
+spacy
+seaborn
